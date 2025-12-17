@@ -746,6 +746,7 @@ Inspired by [awesome-php](https://github.com/ziadoz/awesome-php).
 *Libraries for working with human languages.*
 
 - General
+    * [NobodyWho](https://github.com/nobodywho-ooo/nobodywho) - A simple way to run an LLM locally. Supports tool calling and grammar constrained sampling.
     * [gensim](https://github.com/RaRe-Technologies/gensim) - Topic Modeling for Humans.
     * [langid.py](https://github.com/saffsd/langid.py) - Stand-alone language identification system.
     * [nltk](http://www.nltk.org/) - A leading platform for building Python programs to work with human language data.
